@@ -1,32 +1,46 @@
-# CodeAlpha Project: Sentiment Analysis
+# Student Performance Data Visualization
 
-This project analyzes text reviews and classifies them as positive, negative or neutral. It also identifies a dominant emotion and visualizes sentiment patterns over time.
+## CodeAlpha Internship — Task 3: Data Visualization
 
-## Features
-- Text cleaning and lexicon-based NLP analysis
-- Positive, negative and neutral sentiment classification
-- Emotion detection for joy, anger, sadness, trust and fear
-- Interactive Streamlit dashboard
-- CSV upload support
-- Monthly sentiment trends and downloadable results
+### Project objective
+Turn student performance data into clear charts and an interactive dashboard to make patterns easier to understand.
 
-## Dataset
-The bundled `data/reviews.csv` file contains generated demonstration reviews and is not real Amazon, social-media or news data. It is suitable for demonstrating the workflow. Replace it or upload a CSV containing at least a `Review` column. Optional columns are `Date`, `Rating` and `Source`.
+### Dataset
+The project uses the same 1,000-row generated sample dataset as the EDA project:
+`data/student_performance.csv`
 
-## Setup
+The dataset is synthetic sample data for learning. It does not contain real student records and should not be described as real institutional data.
+
+### Visualizations included
+1. Distribution of student average scores
+2. Average performance by subject
+3. Study hours vs average score, with trend line
+4. Score distribution by test-preparation status
+5. Attendance vs average score, with trend line
+6. Correlation heatmap
+7. Performance-level distribution
+
+### Interactive dashboard
+The Streamlit dashboard includes filters for gender and test-preparation status, KPI metrics, interactive Plotly charts, a data preview, and CSV download.
+
+### Setup
 ```bash
 pip install -r requirements.txt
 ```
 
-## Run the analysis
+### Generate visualization files
 ```bash
-python eda_analysis.py
+python visualize.py
 ```
+Interactive HTML charts and summary CSV files are saved in `outputs/`.
 
-## Run the dashboard
+### Run the dashboard
 ```bash
 streamlit run app.py
 ```
 
-## Interpretation
-The bundled lexicon is a simple demonstration classifier. It may misclassify sarcasm, slang or domain-specific language. For a production system, evaluate a larger labeled dataset and consider VADER or a supervised NLP model.
+### GitHub repository name
+`CodeAlpha_Student_Performance_Data_Visualization`
+
+### Suggested project description
+Created an interactive Student Performance Data Visualization project using Python, Pandas, Plotly and Streamlit. Visualized subject scores, study habits, attendance and test-preparation patterns through interactive charts and a dashboard.

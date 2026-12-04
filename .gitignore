@@ -1,6 +1,5 @@
-Rs/
+EDA/
 .venv/
 venv/
 __pycache__/
 *.py[cod]
-.streamlit/
